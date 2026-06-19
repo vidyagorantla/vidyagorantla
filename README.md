@@ -2,10 +2,31 @@
 
 🎓 Final Year B.Tech CSE Student
 
-💻 Interested in Python, Web Development and Problem Solving
+🌱 Currently Learning:
+- Python
+- Data Structures & Algorithms
+- Full Stack Development
 
-🏆 2nd Prize Winner – Ideathon & Hackathon
+🏆 Achievements:
+- 2nd Prize – Ideathon & Hackathon
+- 2nd Prize – Cyber Security with Agentic AI Hackathon
+- E-Cell Secretary (2026-27)
 
-🚀 E-Cell Secretary (2026-27)
+## 💻 Skills
 
-🌱 Currently Learning Full Stack Development
+- Python
+- MySQL
+- Front-End Basics
+- Canva
+
+## 🚀 Projects
+
+### NISHA
+Women Safety Web Application
+
+### OWASP Chatbot
+AI-powered Web Security Vulnerability Chatbot
+
+## 📫 Connect With Me
+
+LinkedIn: Add Your LinkedIn Link Here
