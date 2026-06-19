@@ -29,4 +29,4 @@ AI-powered Web Security Vulnerability Chatbot
 
 ## 📫 Connect With Me
 
-LinkedIn: Add Your LinkedIn Link Here
+LinkedIn: www.linkedin.com/in/vidya-gorantla-0b5938321
